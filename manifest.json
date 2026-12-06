@@ -1,7 +1,7 @@
 {
-    "short_name": "--yourSiteName--",
-    "name": "--yourSiteName--",
-    "description": "--your description--",
+    "short_name": "Advent",
+    "name": "Advent Calendar",
+    "description": "Open a door each day from December 1 to 24 to reveal a hand-painted watercolor illustration.",
     "icons": [
         {
             "src": "icons/favicon.svg",
@@ -14,8 +14,9 @@
             "sizes": "180x180"
         }
     ],
-    "start_url": "index.html",
-    "background_color": "#eee",
+    "start_url": "./",
+    "scope": "./",
+    "background_color": "#F5EEDF",
     "display": "standalone",
-    "theme_color": "#eee"
+    "theme_color": "#F5EEDF"
 }
