@@ -9,7 +9,7 @@ Constants and state
 ---------------------------------------------------------------------------------------------------*/
 
 const USE_SERVICE_WORKER = true;
-const SERVICE_WORKER_VERSION = "2026-12-06-v1";
+const SERVICE_WORKER_VERSION = "2026-12-06-v2";
 const AUTO_RELOAD_ON_SW_UPDATE = true;
 const DOOR_ORDER = [17, 6, 3, 12, 21, 8, 14, 5, 19, 1, 24, 10, 22, 9, 15, 7, 4, 11, 23, 2, 18, 13, 20, 16];
 const doors = new Map();

@@ -36,8 +36,27 @@ const ALLOWED_ORIGINS = new Set([
 	// add more if needed
 ]);
 
-self.addEventListener("install", () => {
+const CORE_ASSETS = [
+	"./",
+	"./index.html",
+	"./manifest.json",
+	"./css/style.css",
+	"./js/app.js",
+	"./js/service-worker-registration.js",
+	"./icons/favicon.svg",
+	"./icons/favicon.png",
+	"./icons/180x180.png",
+	"./svg/paper-noise.svg",
+	"./svg/github.svg",
+	"./svg/threads.svg",
+	...Array.from({ length: 24 }, (_, index) => `./img/Adventskalender_${index + 1}.jpg`),
+];
+
+self.addEventListener("install", (event) => {
 	self.skipWaiting();
+	event.waitUntil(
+		caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)),
+	);
 });
 
 self.addEventListener("message", (event) => {
