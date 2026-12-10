@@ -340,6 +340,10 @@ html:has(dialog[open]) {
     color: var(--font-color);
 }
 
+#illustrationDialog:focus {
+    outline: none;
+}
+
 #illustrationDialog[open] {
     animation: reveal var(--transition-time) ease-out;
 }
