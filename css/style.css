@@ -340,7 +340,7 @@ html:has(dialog[open]) {
     color: var(--font-color);
 }
 
-#illustrationDialog:focus {
+dialog:focus {
     outline: none;
 }
 
